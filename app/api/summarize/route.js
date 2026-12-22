@@ -326,8 +326,8 @@ export const POST = async (request) => {
     const provider = (process.env.LLM_PROVIDER || "ollama").toLowerCase();
     const model =
       provider === "ollama"
-        ? process.env.OLLAMA_MODEL || "gemma4:e2b"
-        : process.env.OPENROUTER_MODEL || "z-ai/glm-5.3:free";
+        ? process.env.OLLAMA_MODEL || "nemotron-3-super-120b-a12b"
+        : process.env.OPENROUTER_MODEL || "google/gemini-2.5-flash-lite";
 
     if (provider !== "ollama" && provider !== "openrouter") {
       return Response.json(
